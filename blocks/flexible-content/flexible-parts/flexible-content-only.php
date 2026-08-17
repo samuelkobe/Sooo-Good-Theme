@@ -1,0 +1,1 @@
+<div class="font-normal flex flex-col gap-y-4 lg:gap-y-6 text-base leading-relaxed lg:text-xl lg:leading-loose mt-4 lg:mt-8 <?php echo $content_colour; ?>"><?php echo get_sub_field( 'content', false, false ); ?></div>

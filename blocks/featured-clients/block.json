@@ -1,0 +1,16 @@
+{
+  "name": "acf/featured-clients",
+  "title": "Featured Clients",
+  "description": "A block for all Featured Clients.",
+  "style": ["file:./featured-clients.css"],
+  "category": "formatting",
+  "icon": "star-filled",
+  "keywords": ["Clients", "Featured Clients", "layout", "webok"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "featured-clients.php"
+  },
+  "supports": {
+    "anchor": true
+  }
+}

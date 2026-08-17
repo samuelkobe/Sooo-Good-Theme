@@ -1,0 +1,65 @@
+/* Styles so they appear in the CSS aspect-instagram aspect-tall aspect-square aspect-video aspect-portrait aspect-landscape */
+
+[data-flexible-col="left"] [data-media-padding="true"] {
+  padding-right: 0;
+}
+
+[data-flexible-col="right"] [data-media-padding="true"] {
+  padding-left: 0;
+}
+
+.flexible-content-wrapper[data-media-padding="true"] {
+  @media (max-width: 1023px) {
+    order: 0;
+  }
+}
+
+/* styles specific to content added. */
+/* left */
+.container > .flexible-inner-container > [data-flexible-col="left"] {
+  order: 1;
+}
+
+/* right */
+.container > .flexible-inner-container > [data-flexible-col="right"] {
+  order: 2;
+}
+
+.container
+  > .flexible-inner-container
+  > [data-flexible-col="left"]
+  + [data-flexible-col="right"]:has(
+    > div:first-child[data-media-padding="true"]
+  ) {
+  order: 0;
+}
+
+/* FAQs */
+.faq-item .faq-answer {
+  display: none;
+}
+
+.faq-item .faq-answer.active {
+  display: block;
+}
+
+.faq-item .faq-question .faq-toggle.active span.faq-tab {
+  rotate: 180deg;
+}
+
+.faq-item .faq-question .faq-toggle span .faq-vert {
+  transform-origin: center;
+  transition: transform 200ms ease-in-out; /* Apply transition to the base state */
+  transform: rotate(0deg); /* Original rotation state */
+}
+
+.faq-item .faq-question .faq-toggle.active span .faq-vert {
+  transform-origin: center;
+  transition: transform 200ms ease-in-out;
+  transform: rotate(90deg);
+}
+
+/* If you need to revert to the original state when .active is removed */
+.faq-item .faq-question .faq-toggle span .faq-vert {
+  transform: rotate(0deg); /* resets the rotation */
+}

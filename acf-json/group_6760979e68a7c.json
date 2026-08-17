@@ -1,0 +1,55 @@
+{
+    "key": "group_6760979e68a7c",
+    "title": "VAR: Colours",
+    "fields": [
+        {
+            "key": "field_676097d1d54b4",
+            "label": "Colour Settings",
+            "name": "block_colour_settings",
+            "aria-label": "",
+            "type": "radio",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "white": "<span style=\"color: #FFFFFF; padding: 2px; background-color: #1D1E24; font-weight: bold;\">Light<\/span>",
+                "main": "<span style=\"color: #FCC953; font-weight: bold;\">Main<\/span>",
+                "secondary": "<span style=\"color: #3C9071; font-weight: bold;\">Secondary<\/span>",
+                "tertiary": "<span style=\"color: #3188C2; font-weight: bold;\">Tertiary<\/span>",
+                "quaternary": "<span style=\"color: #EA463C; font-weight: bold;\">Quaternary<\/span>",
+                "dark": "<span style=\"color: #1D1E24; font-weight: bold;\">Dark<\/span>"
+            },
+            "default_value": "white",
+            "return_format": "value",
+            "allow_null": 0,
+            "other_choice": 0,
+            "allow_in_bindings": 1,
+            "layout": "vertical",
+            "save_other_choice": 0
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "!=",
+                "value": "theme-settings"
+            }
+        ]
+    ],
+    "menu_order": 99,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1743192948
+}

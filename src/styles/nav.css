@@ -1,0 +1,28 @@
+nav > div > div > div > ul > li > a,
+.footer-menu-styles > li > a,
+.contact-anchors,
+.testimonials-anchors > h3 {
+  @apply border-b-2 border-solid border-b-dark border-opacity-0 transform transition-all duration-300;
+}
+
+nav > div > div > div > ul > li.active > a,
+.footer-menu-styles > li.active > a {
+  @apply border-b-2 border-solid border-opacity-100;
+}
+
+nav > div > div > div > ul > li > a:hover,
+.footer-menu-styles > li > a:hover,
+.contact-anchors:hover,
+.testimonials-anchors > h3:hover {
+  @apply border-b-2 border-solid border-opacity-100 transform transition-all duration-300;
+}
+
+nav > div > div > div > ul > li.active,
+.footer-menu-styles > li.active {
+  @apply pointer-events-none;
+}
+
+nav > div > div > div > ul > li.active > .a:hover,
+.footer-menu-styles > li.active > .a:hover {
+  @apply border-b-2 border-solid border-opacity-100 transform transition-all duration-300;
+}
